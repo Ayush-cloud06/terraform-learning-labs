@@ -24,7 +24,4 @@ resource "aws_iam_user_login_profile" "users_login" {
   }
 }
 
-output "password" { //don't do it man :P
-  value     = { for user, user_login in aws_iam_user_login_profile.users_login : user => user_login.password }
-  sensitive = true
-}
+# No password output: even a sensitive output is stored in plain text in the state.

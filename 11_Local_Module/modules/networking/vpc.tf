@@ -61,7 +61,7 @@ resource "aws_route_table" "public_rtb" {
   count  = length(local.public_subnets) > 0 ? 1 : 0
 
   route {
-    cidr_block = "10.0.0.0/0"
+    cidr_block = "0.0.0.0/0"
     gateway_id = aws_internet_gateway.this[0].id
 
   }

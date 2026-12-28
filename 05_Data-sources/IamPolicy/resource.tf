@@ -1,3 +1,4 @@
+# Insecure by design (lab): SSH is open to 0.0.0.0/0. Use Session Manager or a fixed source range instead.
 data "aws_vpc" "prod_vpc" {
   tags = {
     Env = "Prod"
