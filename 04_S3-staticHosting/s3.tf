@@ -1,3 +1,4 @@
+# Insecure by design (lab): the bucket is public to show static hosting. Use CloudFront with origin access control instead.
 resource "random_id" "bucket_suffix" {
   byte_length = 4
 }

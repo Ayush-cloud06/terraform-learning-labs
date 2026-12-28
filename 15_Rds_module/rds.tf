@@ -7,6 +7,6 @@ module "database" {
   subnet_ids         = []
   credentials = {
     username = "admin"
-    password = "Az1234"
+    password = var.db_password
   }
 }

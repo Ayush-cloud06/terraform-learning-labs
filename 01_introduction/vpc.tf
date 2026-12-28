@@ -1,7 +1,7 @@
 
 # 1_introduction
 
-//This demo was created while following the **Lauro Ifalho Muller** Terraform course. It covers a basic VPC setup (IaC fundamentals).
+//This demo was created while following the **Lauro Fialho Müller** Terraform course. It covers a basic VPC setup (IaC fundamentals).
 
 
 
